@@ -1,0 +1,123 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShieldGuard Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0b1016;
+      --card: #121923;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #10b981;
+      --border: #1e293b;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    h1 {
+      margin-top: 0;
+      color: var(--accent);
+      font-size: 1.9rem;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      color: var(--muted);
+    }
+    strong {
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for ShieldGuard</h1>
+    <p><strong>Effective Date:</strong> December 16, 2026</p>
+
+    <p>
+      ShieldGuard is an on-device privacy audit and monitoring-control utility for Android.
+      We built ShieldGuard so you can inspect and limit device monitoring without sending any
+      personal data off your phone.
+    </p>
+
+    <h2>1. Zero Data Collection &amp; Offline Operation</h2>
+    <p>
+      ShieldGuard does <strong>not</strong> collect, store on external servers, sell, or share any
+      personal information, usage analytics, crash telemetry, advertising identifiers, or browsing
+      activity. The app does not request Android's <code>INTERNET</code> permission and operates
+      entirely on your device.
+    </p>
+
+    <h2>2. Local Preferences Stored on Your Device</h2>
+    <p>
+      Your UI preferences (such as dark theme, self-check toggle confirmations, and the list of
+      package names you choose to block in the local firewall) are stored solely on your device in
+      private app storage (Android DataStore) and are removed if you uninstall the app or clear its data.
+    </p>
+
+    <h2>3. Local On-Device VPN Firewall (<code>VpnService</code>)</h2>
+    <p>
+      When you enable the Auto-Firewall feature, ShieldGuard uses Android's <code>VpnService</code>
+      API to create a strictly local, on-device virtual network interface.
+    </p>
+    <ul>
+      <li>Only the specific AI or background-monitoring apps you select are routed into the local sink tunnel.</li>
+      <li>Packets from those selected apps are immediately dropped locally in memory to cut off outbound network access.</li>
+      <li>ShieldGuard does not inspect, log, record, decrypt, or forward your network traffic to any external server or third party.</li>
+    </ul>
+
+    <h2>4. Optional Hands-Free Auto-Tapper (Accessibility Service)</h2>
+    <p>
+      If you explicitly enable <strong>ShieldGuard Auto-Tapper</strong> in Android Accessibility Settings
+      and confirm the pre-control warning dialog, ShieldGuard uses Android's Accessibility API solely
+      to navigate System Settings and tap battery, permission, assistant, location, and disable
+      confirmation buttons on your behalf during tasks you initiate.
+    </p>
+    <ul>
+      <li>ShieldGuard never captures passwords, messages, photos, or content from personal or third-party apps.</li>
+      <li>No screen data is ever stored or transmitted off your device.</li>
+      <li>You can cancel any automated sequence during the 3-second countdown or via the live notification Stop button.</li>
+    </ul>
+
+    <h2>5. Installed App Inspection &amp; Optional Device Owner Mode</h2>
+    <p>
+      ShieldGuard reads installed app metadata and declared permissions locally using Android's
+      <code>PackageManager</code> solely to show what sensors each app accesses and whether it can
+      monitor in the background. If you optionally provision ShieldGuard as a Device Owner via ADB,
+      device policy controls run exclusively on-device at your direction.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      ShieldGuard does not knowingly collect personal information from anyone, including children
+      under 13, because it collects no personal data at all.
+    </p>
+
+    <h2>7. Changes &amp; Contact</h2>
+    <p>
+      If this Privacy Policy is updated, the revised version will be posted at this URL with an
+      updated effective date. For privacy questions, contact the developer at:
+      <strong>[REPLACE_WITH_YOUR_SUPPORT_EMAIL]</strong>.
+    </p>
+  </main>
+</body>
+</html>
